@@ -58,6 +58,5 @@ if [ "$ARG" = "--update" ]; then
 else
   say ""
   say "Timelines $version is installed. Look for the timeline icon in your menu bar."
-  say "Tip: right-click the icon and choose Open at login."
 fi
 case ":$PATH:" in *":$BIN:"*) ;; *) say "(The 'timelines' command is in $BIN, which isn't on your PATH. You don't need it; the app updates itself.)";; esac
